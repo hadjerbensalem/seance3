@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire </title>
+</head>
+
+<body>
+    <form action="">
+           <h1>Formulaire d'Inscription</h1> 
+           <br>
+           <!-- NOM -->
+           <section>
+               <label for="">Nom :</label>
+               <input type="texe" placeholder="votre nom complet" title="obligatoire!"required >
+           </section>
+           <br>
+           <!-- EMAIL -->
+           <section>
+              <label for="">Email :</label>
+              <input type="email" placeholder="exemple@gmail.com" title="obligatoire!"required>
+           </section>
+           <br>
+           <!-- PASSWORD -->
+           <section>
+              <label for="">mot de pass :</label>
+              <input type="password"  title="obligatoire!"required maxlength="8" >
+           </section>
+           <br>
+           <!-- AGE  -->
+             <section>
+              <label for="">Age :</label>
+              <input type="number" min="18" title="obligatoire!"required>
+           </section>
+           <br>
+           <!-- BIRTHDAY -->
+           <section>
+              <label for="">Date de naissance: </label>
+              <input type="date" title="pas obligatoire" >
+           </section>
+           <br>
+           <!-- COLOR -->
+           <section>
+              <label for="">Couleur préférée :</label>
+              <input type="color"title="pas obligatoire">
+           </section>
+           <br>
+           <!-- VOLUME -->
+           <section>
+              <label for="">Volume préféré : </label>
+              <input type="range"title="pas obligatoire">
+           </section>
+           <br>
+           <!-- PDP -->
+            <section>
+              <label for="">Photo de profil :  </label>
+              <input type="file"title="obligatoire!" required>
+           </section>
+           <br>
+           <!-- GENRE -->
+           <section>
+              <label for="">Genre: </label> <br>
+              <input type="radio"title="obligatoire!" required > 
+              <input type="radio"title="obligatoire!" required > 
+              <!-- MA3RFTCH NKTB FEMME HOMME   -->
+           </section>
+           <br>
+           <!-- HOBBIES-->
+           <section>
+            <label for="">Centres d’intérêt :</label>
+            <input type="checkbox"title="pas obligatoire">
+            <input type="checkbox"title="pas obligatoire">
+            <!-- MA3RFTCH NKTB MUSIQUE SPORT  -->
+           </section>
+           <br>
+           <!-- ETUDE -->
+            <section>
+                <label for="">Niveau d'études :</label>
+                <select title="obligatoire!" required>
+                    <option disabled selected>niveau</option>
+                    <option value="">bac</option>
+                    <option value="">licence</option>
+                    <option value="">master</option>
+                </select>
+            </section>
+            <br>
+            <!-- TEXTAREA -->
+             <section>
+                <fieldset>
+                    <legend>Pourquoi vous inscrire ?</legend>
+                    <textarea placeholder="expliquez ici ..." title="pas obligatoire"></textarea>
+                </fieldset>
+             </section>
+             <br>
+
+             <button>S'inscrire</button>
+             <button>Reinitialiser</button>
+    </form>
+
+    <div>
+ <section>
+    <h2>Image</h2>
+     <figure>
+        <img width="200" src="268733021966c291d274de92fcd9af1d (1).jpg" alt="image">
+        <figcaption>Exemple de photo de profil</figcaption>
+     </figure>
+    </section>
+ <section>
+    <h2>Audio</h2>
+    <audio controls src="عدنا.mp3" loop></audio>
+ </section>
+ <section>
+        <h2>Vidéo MP4</h2>
+        <video controls width="200" src="coffee.mp4" muted autoplay></video>
+</section>
+<!-- TABLEAU -->
+<section>
+    <h2>Liste des inscrits (exemple)</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>nom</th>
+                <th>email</th>
+                <th>niveau</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Amina</td>
+                <td>amina@gmail.com</td>
+                <td>licence</td>
+            </tr>
+            <tr>
+                <td>Yacine </td>
+                <td>yacine@gmail.com</td>
+                <td>master</td>
+            </tr>
+        </tbody>
+    </table>
+</section>
+</div>
+</body>
+</html>
